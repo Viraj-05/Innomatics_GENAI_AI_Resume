@@ -1,0 +1,3 @@
+Python developer with basic ML knowledge.
+Used Pandas and APIs.
+Worked on small data projects.

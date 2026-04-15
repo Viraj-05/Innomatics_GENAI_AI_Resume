@@ -1,0 +1,9 @@
+We are hiring a Data Scientist.
+
+Requirements:
+ Python
+ Machine Learning
+ NLP
+ Pandas, NumPy
+ Experience with APIs
+ Knowledge of Deep Learning is a plus

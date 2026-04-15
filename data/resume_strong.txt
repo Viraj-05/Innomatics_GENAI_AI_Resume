@@ -1,0 +1,4 @@
+Python developer with 3 years experience.
+Worked on Machine Learning and NLP projects.
+Used Pandas, NumPy, FastAPI.
+Built AI systems using deep learning.
